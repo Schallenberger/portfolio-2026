@@ -9,6 +9,14 @@ npm install
 npm run dev
 ```
 
+## Windows (se `npm install` falhar com script-shell)
+
+Se você tiver `npm config get script-shell` apontando para `bash`, pode ajustar para o `cmd.exe` localmente (não versionado):
+
+```bash
+npm config set script-shell "C:\\Windows\\System32\\cmd.exe"
+```
+
 ## Build / export estático
 
 Este projeto está configurado com `output: "export"` em `next.config.ts`.
